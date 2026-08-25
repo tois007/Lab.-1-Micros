@@ -1,4 +1,4 @@
-//Codigo realizado en Micro Phyton
+#Codigo realizado en Micro Phyton
 # Control de motor 28BYJ-48 con ESP32-S3, teclado 4x4, LCD I2C y sensor HOME
 
 # ============================================================
